@@ -13,13 +13,11 @@
 
 ## The Adds
 ### Annointed Diciple
-
-`INTERRUPT PRIORITY`
 |Ability|Strategy|Description|
 |---|---|---|
 |Heal|*INTERRUPT PRIMARY*|`Heals adds.`|
 |Pennance|*INTERRUPT SECONDARY*|`Atones.`|
-|Divine Burst|*INTTERUPT TERTIARY*|Bursts divinely.
+|Divine Burst|*INTTERUPT TERTIARY*|Bursts divinely.|
 
 ### Crusaders
 |Ability|Strategy|Description|
