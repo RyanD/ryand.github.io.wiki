@@ -5,7 +5,7 @@
 2. Seal of Retribution == BOSS
 3. Seal of Reckoning   == ADDS
 
-![img](bda1.png)
+![img](./bda1.png)
 
 ### Boss Abilities
 |Ability|Strategy|Description|
