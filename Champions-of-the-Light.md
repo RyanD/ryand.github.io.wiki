@@ -15,9 +15,11 @@
 ### Annointed Diciple
 
 `INTERRUPT PRIORITY`
-1. Heal
-2. Pennance
-3. Divine Burst (if interrupt-heavy)
+|Ability|Strategy|Description|
+|---|---|---|
+|Heal|*INTERRUPT PRIMARY*|`Heals adds.`|
+|Pennance|*INTERRUPT SECONDARY*|`Atones.`|
+|Divine Burst|*INTTERUPT TERTIARY*|Bursts divinely.
 
 ### Crusaders
 |Ability|Strategy|Description|
