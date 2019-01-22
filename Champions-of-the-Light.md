@@ -1,5 +1,3 @@
-# Champions Of The Light
-
 ## The Boss
 1. Keep adds `30 yards` from Boss
 2. Seal of Retribution == BOSS
