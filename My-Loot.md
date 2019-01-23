@@ -1,4 +1,5 @@
 |BOSS|Loot Pieces|Left|
+|---|---|---|
 |Champions of the Light|3|3|		
 |Grong|2|2|		
 |Jadefire Masters|1|1|
