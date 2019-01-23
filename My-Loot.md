@@ -1,4 +1,4 @@
-|BOSS|Loot||Status|
+|BOSS|Loot|Status|
 |---|---|---|
 |Champions of the Light|3|DEAD|
 |Grong|2|DEAD|
