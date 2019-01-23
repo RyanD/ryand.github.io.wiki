@@ -1,6 +1,6 @@
 Battle of Dazar’alor Boss Guides
 
-*[[LOOT|My Loot]]
+*[[LOOT|My Loot]]*
 
 1. [[Champions of the Light|Champions-of-the-light]]
 2. [[Grong|Grong]]
