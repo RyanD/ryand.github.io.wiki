@@ -1,10 +1,14 @@
 Battle of Dazar’alor Boss Guides
 
-*[[LOOT|My Loot]]*
-
-1. [[Champions|Champions-of-the-light]]
-2. [[Grong|Grong]]
-3. [[Jadefire|Jadefire-masters]]
-4. [[Opulence|Opulence]]
-5. [[Conclave|Conclave-of-the-chosen]]
+|BOSS|Loot|Status|
+|---|---|---|
+|[[Champions\|Champions-of-the-light]]|3|DEAD|
+|[[Grong\|Grong]]|2|DEAD|
+|[[Jadefire\|Jadefire-masters]]|1|DEAD|
+|[[Opulence\|Opulence]]|1| |
+|[[Conclave\|Conclave-of-the-chosen]]|3| |
+|[[Rastakhan\|Rastakhan]]|1| |
+|[[MekkaTorque\|Mekkatorque]]|1| |
+|[[Blockade\|Blockade]]|1| |
+|[[Jaina\|Jaina]]|2| |
 
