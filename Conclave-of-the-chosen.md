@@ -6,6 +6,7 @@
 
 ##Paku
 * Kill Paku First.
+
 |Ability|Tactic|Description|
 |---|---|---|
 |Hastening Winds|Avoid|each successful melee attack on the same target will increase Pa'ku's attack speed by 8%.|
