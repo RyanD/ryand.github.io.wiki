@@ -4,11 +4,11 @@
 
 ## Kill Guardians
 
-|Ability|Tactic|Description|
-|---|---|---|
-|Crush|Avoid|180 degree smash (Left hand = left, Right hand = right, both hands = front)|
-|Volatile Charge|Run Out|Pulse damage drops orb that deals damage.|
-|Flames of Punishment|Avoid|Circular flames|
+|Side|Ability|Tactic|Description|
+|---|---|---|---|
+|Both|Crush|Avoid|180 degree smash (Left hand = left, Right hand = right, both hands = front)|
+|Left|Volatile Charge|Run Out|Pulse damage drops orb that deals damage.|
+|Right|Flames of Punishment|Avoid|Circular flames|
 
 *Every 10% Health, boss moves rooms and sets old room ablaze*
 
