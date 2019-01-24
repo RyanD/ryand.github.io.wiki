@@ -1,6 +1,6 @@
 ![](https://github.com/RyanD/ryand.github.io/blob/master/map.png)
 
-**SPLIT INTO 2 GROUPS: RANGED LEFT, MELEE RIGHT**
+**SPLIT INTO 2 GROUPS**
 
 ## Kill Guardians
 
