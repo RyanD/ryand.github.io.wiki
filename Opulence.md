@@ -30,3 +30,15 @@
 |DPS|*Opal*|Cleave/AOE|
 |DPS|Topaz|Ranged|
 |DPS|Emerald|Stand still stacking buff|
+
+## Fight The Boss
+|Ability|Tactic|Description|
+|---|---|---|
+|Liquid Gold|Run Out -> Dispel|When dispelled leaves a ring.|
+|Spirit of Gold|Stun, Slow, Kill|Kill adds before they reach the edge, or they throw coins.|
+|_Wall of Greed_|Soft Enrage|.|
+|_Coin Sweep_|TANK Mitigate|Tanks take heavy damage|
+|_Coin Shower_|Soak ring|Ring of coins.
+
+
+
