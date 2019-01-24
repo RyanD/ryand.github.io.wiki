@@ -12,7 +12,7 @@
 |Gift of Wind|Dispel| this buffs all friendly bosses and adds with 45% haste and 75% movement speed|
 |*Pa'ku's Wrath*|Stand in circle|Boss jumps to edge from center.|
 
-##Gonk
+## Gonk
 
 |Ability|Tactic|Description|
 |---|---|---|
@@ -20,14 +20,14 @@
 |Crawling Hex|Dispel once clear|Turns you into baby raptor.  Spreads when dispelled if not isolated.|
 |*Gronk's Wrath*|CC burn adds|Boss spawns adds that fixate players.|
 
-##Kimbul
+## Kimbul
 
 |Ability|Tactic|Description|
 |---|---|---|
 |Lacerating Claws|Avoid|Frontal cone with DOT|
 |*Kimbul's Wrath*|Spread|Marks players then deals 5 yards AOE when hit.|
 
-##Akunda
+## Akunda
 
 |Ability|Tactic|Description|
 |---|---|---|
