@@ -8,25 +8,25 @@
 |---|---|---|
 |Crush|Avoid|180 degree smash (Left hand = left, Right hand = right, both hands = front)|
 |Volatile Charge|Run Out|Pulse damage drops orb that deals damage.|
-|Flames of Punishment|Avoid circular flames||
+|Flames of Punishment|Avoid|Circular flames|
 
 *Every 10% Health, boss moves rooms and sets old room ablaze*
 
 ### Traps
 |Trap|Tactic|
 |---|---|
-|Flamejet| Avoid flames|
+|Flame-jet| Avoid flames|
 |Ruby Beam|Kite it out of the way in a blob|
 |Pulse Quickening Toxin|Ramping damp, buffs below 50% health|
-|Hex of Lethargy|Dispell|Debuff damages when moving.|
+|Hex of Lethargy|Dispel|Debuff damages when moving.|
 
 ## Steal Jewels
-|Role|Gem|---|
+|Role|Gem|Effects|
 |---|---|---|
 |Tank|Diamond|Damage shield that depletes at 300% health.  Swap tanks.|
 |Heal|Amethyst (1 per side)||
 |Heal|Tailwind Sapphire||
 |DPS|Ruby|1 per side|
-|DPS|Opal|cleave/AOE|
+|DPS|*Opal*|Cleave/AOE|
 |DPS|Topaz|Ranged|
 |DPS|Emerald|Stand still stacking buff|
