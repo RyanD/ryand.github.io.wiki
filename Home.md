@@ -5,7 +5,7 @@ Battle of Dazar’alor Boss Guides
 |[[Champions\|Champions-of-the-light]]|3|DEAD|
 |[[Grong\|Grong]]|2|DEAD|
 |[[Jadefire\|Jadefire-masters]]|1|DEAD|
-|[[Opulence\|Opulence]]|1| |
+|~~[[Opulence\|Opulence]]~~|0|DEAD|
 |[[Conclave\|Conclave-of-the-chosen]]|3| |
 |[[Rastakhan\|Rastakhan]]|1| |
 |[[MekkaTorque\|Mekkatorque]]|1| |
