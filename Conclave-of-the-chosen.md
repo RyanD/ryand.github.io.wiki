@@ -8,10 +8,12 @@
 * Kill Paku First.
 |Ability|Tactic|Description|
 |---|---|---|
-|Hastening Winds||each successful melee attack on the same target will increase Pa'ku's attack speed by 8%.|
+|Hastening Winds|Avoid|each successful melee attack on the same target will increase Pa'ku's attack speed by 8%.|
 |Gift of Wind|Dispel| this buffs all friendly bosses and adds with 45% haste and 75% movement speed|
 |*Pa'ku's Wrath*|Stand in circle|Boss jumps to edge from center.|
+
 ##Gonk
+
 |Ability|Tactic|Description|
 |---|---|---|
 |Wild Maul|Avoid|Frontal Cone|
@@ -19,12 +21,14 @@
 |*Gronk's Wrath*|CC burn adds|Boss spawns adds that fixate players.|
 
 ##Kimbul
+
 |Ability|Tactic|Description|
 |---|---|---|
 |Lacerating Claws|Avoid|Frontal cone with DOT|
 |*Kimbul's Wrath*|Spread|Marks players then deals 5 yards AOE when hit.|
 
 ##Akunda
+
 |Ability|Tactic|Description|
 |---|---|---|
 |Thundering Storm|Avoid|a cast that deals high magic damage to anyone within 10 yards of the boss.|
