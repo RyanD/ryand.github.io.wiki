@@ -17,7 +17,7 @@
 |---|---|
 |Flame-jet| Avoid flames|
 |Ruby Beam|Kite it out of the way in a blob|
-|Pulse Quickening Toxin|Ramping damp, buffs below 50% health|
+|Pulse Quickening Toxin|Ramping damage, buffs below 50% health|
 |Hex of Lethargy|Dispel|Debuff damages when moving.|
 
 ## Steal Jewels
