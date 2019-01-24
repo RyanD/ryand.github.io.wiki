@@ -2,9 +2,9 @@ Battle of Dazar’alor Boss Guides
 
 |BOSS|Loot|Status|
 |---|---|---|
-|[[Champions\|Champions-of-the-light]]|3|DEAD|
-|[[Grong\|Grong]]|2|DEAD|
-|[[Jadefire\|Jadefire-masters]]|1|DEAD|
+|[[Champions\|Champions-of-the-light]]|3| |
+|[[Grong\|Grong]]|2| |
+|[[Jadefire\|Jadefire-masters]]|1| |
 |~~[[Opulence\|Opulence]]~~|0|DEAD|
 |[[Conclave\|Conclave-of-the-chosen]]|3| |
 |[[Rastakhan\|Rastakhan]]|1| |
