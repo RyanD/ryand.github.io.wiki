@@ -24,8 +24,8 @@
 |Role|Gem|Effects|
 |---|---|---|
 |Tank|Diamond|Damage shield that depletes at 300% health.  Swap tanks.|
-|Heal|Amethyst (1 per side)||
-|Heal|Tailwind Sapphire||
+|Heal|Amethyst (1 per side)|Shadow damage shield.  NECESSARY.|
+|Heal|Tailwind Sapphire|Heals not assigned Amethyst.|
 |DPS|Ruby|1 per side|
 |DPS|*Opal*|Cleave/AOE|
 |DPS|Topaz|Ranged|
