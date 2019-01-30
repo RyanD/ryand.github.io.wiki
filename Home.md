@@ -2,7 +2,7 @@ Battle of Dazar’alor Boss Guides
 
 |BOSS|Loot|Status|
 |---|---|---|
-|[[Champions\|Champions-of-the-light]]|3| |
+|[[Champions\|Champions-of-the-light]]|3|DEAD |
 |[[Grong\|Grong]]|2| |
 |[[Jadefire\|Jadefire-masters]]|1| |
 |[[Opulence\|Opulence]]|0| |
