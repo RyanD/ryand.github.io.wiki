@@ -1,7 +1,3 @@
-
-
-![img](https://github.com/RyanD/ryand.github.io/blob/master/bda1.png)
-
 ### Boss Abilities
 #### Enrage at 70% & 40%.  Save lust. ####
 
