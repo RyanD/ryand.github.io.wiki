@@ -6,7 +6,8 @@
 |Bestial Combo|Tank Swap|`Bites or Smashes, tanks can take 1 of each.`|
 |Reverberating Slam|Stay spread, stay out of circle.|`Slams random melee, leaves spot that explodes`|
 |Tantrum|Control Rage|`Big Raid Damage over 4 seconds, use APE CORES to limit ability.`|
-
+|**HEROIC:** Bestial Throw|Target Run Out|`Boss throws tank at random player, does AOE on impact.`|
+|**HEROIC:** Ferocious Roar|Stay within 5 yards|``|
 ### ADD: Apetagonizer 3000
 |Ability|Strategy|Description|
 |---|---|---|
@@ -19,5 +20,3 @@
 ## Heroic
 |Ability|Strategy|Description|
 |---|---|---|
-|Bestial Throw|Target Run Out|`Boss throws tank at random player, does AOE on impact.`|
-|Ferocious Roar|Stay within 5 yards|``|
