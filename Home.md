@@ -1,3 +1,6 @@
+# Elite Dangerous
+[]
+
 Battle of Dazar’alor Boss Guides
 
 |BOSS|Loot|Status|
