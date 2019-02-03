@@ -1,5 +1,5 @@
 # Elite Dangerous
-[]
+[ED-Discovery-Log]
 
 Battle of Dazar’alor Boss Guides
 
