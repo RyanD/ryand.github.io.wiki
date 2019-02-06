@@ -1,4 +1,4 @@
-|BOSS|Loot|Status|
+|BOSS|Loot Priority|Status|
 |---|---|---|
 |[[Champions\|Champions-of-the-light]]|3||
 |[[Grong\|Grong]]|2||
