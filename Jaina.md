@@ -13,8 +13,24 @@
 |*Ring of Ice*|Freezes everyone in 30 yards, Freezes people outside.|Leave ring, step into fire as cast ends.|
 |*Timewarp*|At 70% Health in Heroic, she speeds up!|
 
-# Phase 2 -> at 60%
+# Phase 2 -> at 60% 
 
+**GOAL:** Find Jaina and Kick Howling Winds
+
+Dodge Howling Winds
+Dodge Glacial Shards
+
+Arctic Ground|SUPER ICE|Avoid, gives Chill stacks
+Broadside: Jaina's ship drops dot that ends up as void zone, run out of raid, unless needed.
+Siegebreaker Blast: Targets player, in 10 sec explodes with damage over distance.  RUN OUT.
+Unexploded Ordinance: 3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.
+
+Exploded ordinance leaves fire circle, use to drop stacks, 15 seconds then EXPLODE.  Don't be in EXPLODE.
+
+|*Ice Shard*|Tank physical damage|On Heroic also applies stack that leads to tank swap.|
+Avalanche |Now only affects tank, drops shard projectiles.  RUN OUT & Dodge
+Glacial Ray|Ice Laser, AVOID! straight from facing|
+Icefall - avoid circle, then comets leave trail
 
 
 ## Kul Tiran Marines
