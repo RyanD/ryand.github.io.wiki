@@ -4,13 +4,13 @@
 
 |Ability|Tactic|Notes|
 |---|---|---|
-|*Chilling Touch* |DROP @ 10 Stacks|Slow, DOT, 20 Stacks or < 80% Health, trapped in Ice block|
-|*Bombard*|AVOID EXCEPT TO DROP|Stay out of fire, but dip in to clear Chilling Touch stacks. *Knockback on Heroic*|
+|*Chilling Touch* |DROP @ 10 STACKS|Slow, DOT, 20 Stacks or < 80% Health, trapped in Ice block|
+|*Bombard*|AVOID EXCEPT DROP|Stay out of fire, but dip in to clear Chilling Touch stacks. *Knockback on Heroic*|
 |*Ice Shard*|TANK|*Heroic: Adds stack to force tank swap.*|
-|*Avalanche*|CLEAR FIRE|Hurls ice, for 5 seconds.  Run it over fire, esp. if on Balista. **LEAVE ONE Fire Patch**| 
+|*Avalanche*|DROP on FIRE|Hurls ice, for 5 seconds.  Run it over fire, esp. if on Ballista. **LEAVE ONE Fire Patch**| 
 |*Grasp of Frost*| DISPEL | Root, Chill, Hurt random player|
-|*Freezing Blast*|AVOID (Skinny Cone)|Knockbacks|
-|*Ring of Ice*|AVOID, STAND IN FIRE|Freezes everyone in 30 yards, Freezes people outside. Leave ring, step into fire as cast ends.|
+|*Freezing Blast*|AVOID | Knockbacks (Skinny Cone)|
+|*Ring of Ice*|DIP FIRE|Dip Into Fire as cast timer hits to break root.|
 |*Timewarp*|N/A|*Heroic: At 70%, she speeds up!|
 
 # Phase 2 -> at 60% 
@@ -21,9 +21,9 @@
 |Howling Winds|DODGE||
 |Glacial Shards|DODGE||
 |Arctic Ground|SUPER ICE|Avoid, gives Chill stacks|
-|Broadside| Jaina's ship drops dot that ends up as void zone, run out of raid, unless needed.|
-|Siegebreaker Blast| Targets player, in 10 sec explodes with damage over distance.  RUN OUT.|
-|Unexploded Ordinance| 3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.|
+|Broadside| RUN OUT or USE on Ordinance|Jaina's ship drops dot that ends up as void zone,, unless needed.|
+|Siegebreaker Blast| RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
+|Unexploded Ordinance|USE|3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.|
 
 
 ![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)]
