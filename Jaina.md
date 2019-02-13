@@ -32,8 +32,8 @@ Exploded ordinance leaves fire circle, use to drop stacks, 15 seconds then EXPLO
 |*Ice Shard*|Tank physical damage|On Heroic also applies stack that leads to tank swap.|
 Avalanche |Now only affects tank, drops shard projectiles.  RUN OUT & Dodge
 Glacial Ray|Ice Laser, AVOID! straight from facing|
-Icefall - avoid circle, then comets leave trail
-
+Glacial Fall - avoid circle, then comets leave trail
+![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)
 
 ## Kul Tiran Marines
 Board and fixate players, drag and cleave.
