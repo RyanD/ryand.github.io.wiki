@@ -2,16 +2,16 @@
 * You are on a boat, don't fall off.
 * Don't LUST on Jaina, she'll Iceblock.
 
-|Ability|Description|Notes|
+|Ability|Tactic|Notes|
 |---|---|---|
-|*Chilling Touch* | Slow, DOT, 20 Stacks or < 80% Health, trapped in Ice block| |
-|*Bombard*|Stay out of fire, but dip in to clear Chilling Touch stacks.|*Knockback on Heroic*|
-|*Ice Shard*|Tank physical damage|On Heroic also applies stack that leads to tank swap.|
-|*Avalanche*|Hurls ice, for 5 seconds.  Run it over fire, esp. if on Balista. **LEAVE ONE Fire Patch**| 
-|*Grasp of Frost*| Dispel | Root, Chill, Hurt random player|
-|*Freezing Blast*|Avoid -> Skinny Cone|Knockbacks|
-|*Ring of Ice*|Freezes everyone in 30 yards, Freezes people outside.|Leave ring, step into fire as cast ends.|
-|*Timewarp*|At 70% Health in Heroic, she speeds up!| |
+|*Chilling Touch* |DROP @ 10 Stacks|Slow, DOT, 20 Stacks or < 80% Health, trapped in Ice block|
+|*Bombard*|AVOID EXCEPT TO DROP|Stay out of fire, but dip in to clear Chilling Touch stacks. *Knockback on Heroic*|
+|*Ice Shard*|TANK|*Heroic: Adds stack to force tank swap.*|
+|*Avalanche*|CLEAR FIRE|Hurls ice, for 5 seconds.  Run it over fire, esp. if on Balista. **LEAVE ONE Fire Patch**| 
+|*Grasp of Frost*| DISPEL | Root, Chill, Hurt random player|
+|*Freezing Blast*|AVOID (Skinny Cone)|Knockbacks|
+|*Ring of Ice*|AVOID, STAND IN FIRE|Freezes everyone in 30 yards, Freezes people outside. Leave ring, step into fire as cast ends.|
+|*Timewarp*|N/A|*Heroic: At 70%, she speeds up!|
 
 # Phase 2 -> at 60% 
 **GOAL:** Find Jaina and Kick Howling Winds
