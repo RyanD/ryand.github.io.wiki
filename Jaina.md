@@ -25,7 +25,7 @@ Broadside: Jaina's ship drops dot that ends up as void zone, run out of raid, un
 Siegebreaker Blast: Targets player, in 10 sec explodes with damage over distance.  RUN OUT.
 Unexploded Ordinance: 3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.
 
-[https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4]
+![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)]
 
 Exploded ordinance leaves fire circle, use to drop stacks, 15 seconds then EXPLODE.  Don't be in EXPLODE.
 
