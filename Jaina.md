@@ -14,13 +14,12 @@
 |*Timewarp*|At 70% Health in Heroic, she speeds up!| |
 
 # Phase 2 -> at 60% 
-
 **GOAL:** Find Jaina and Kick Howling Winds
 
-Dodge Howling Winds
-Dodge Glacial Shards
 |Ability|Description|Notes|
 |---|---|---|
+|Howling Winds|DODGE||
+|Glacial Shards|DODGE||
 |Arctic Ground|SUPER ICE|Avoid, gives Chill stacks|
 |Broadside| Jaina's ship drops dot that ends up as void zone, run out of raid, unless needed.|
 |Siegebreaker Blast| Targets player, in 10 sec explodes with damage over distance.  RUN OUT.|
