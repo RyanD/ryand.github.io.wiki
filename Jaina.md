@@ -48,18 +48,18 @@ Board and fixate players, drag and cleave.
 |Flash Freeze|AVOID|Circle extending from Jaina that freezes then One Shots frozen players at end of cast.|
 |Heart of Frost | Run Out |Explodes after timer|
 |Heroic: Waterbolt Volley|INTERRUPT|Raid Damage|
-|Frozt Nova|Mass Dispel|Frost and Freeze for 8 Sec @ 100 Energy|
-|Arcane Barrage|Avoid|Jaina hurls stuff at you.|
-|*Chilling Touch* |BREAK OUT FRENS|No heat now, so need to break folks out of ice|
-|Broadside| RUN OUT or USE on Ordinance|Jaina's ship drops dot that ends up as void zone,, unless needed.|
-|Siegebreaker Blast| RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
-|*Ice Shard*||Tank physical damage|On Heroic also applies stack that leads to tank swap.|
-|Glacial Ray|AVOID LASER| Jaina casts  laser from facing|
+|Frozt Nova|MASS DISPEL|Frost and Freeze for 8 Sec @ 100 Energy|
+|Arcane Barrage|AVOID|Jaina hurls stuff at you.|
+|*Chilling Touch* |BREAK ICE|No heat now, so need to break folks out of ice|
+|Broadside|RUN OUT or USE|Jaina's ship drops dot that ends up as void zone,, unless needed.|
+|Siegebreaker Blast|RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
+|*Ice Shard*|TANK|Tank physical damage|On Heroic also applies stack that leads to tank swap.|
+|Glacial Ray|AVOID| Jaina casts  laser from her front side.|
 |Ice Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
 |Crystalline Dust|AVOID|Frontal Cone|
 |Shattering Lance|BREAK ICE|Freezes someone, then hurls lance.  Break them out first.|
 |Primastic Image|NUKE|Copies Jaina's abilities.|
-|Heroic: Orb of Frost|Soak Orb Path|Targets someone, fires orb,  soak orb.|
+|Heroic: Orb of Frost|SOAK ORB PATH|Targets someone, fires orb,  soak orb.|
 
 
 
