@@ -19,11 +19,13 @@
 
 Dodge Howling Winds
 Dodge Glacial Shards
+|Ability|Description|Notes|
+|---|---|---|
+|Arctic Ground|SUPER ICE|Avoid, gives Chill stacks|
+|Broadside| Jaina's ship drops dot that ends up as void zone, run out of raid, unless needed.|
+|Siegebreaker Blast| Targets player, in 10 sec explodes with damage over distance.  RUN OUT.|
+|Unexploded Ordinance| 3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.|
 
-Arctic Ground|SUPER ICE|Avoid, gives Chill stacks
-Broadside: Jaina's ship drops dot that ends up as void zone, run out of raid, unless needed.
-Siegebreaker Blast: Targets player, in 10 sec explodes with damage over distance.  RUN OUT.
-Unexploded Ordinance: 3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.
 
 ![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)]
 
