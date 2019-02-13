@@ -13,6 +13,14 @@
 |*Ring of Ice*|DIP FIRE|Dip Into Fire as cast timer hits to break root.|
 |*Timewarp*|N/A|*Heroic: At 70%, she speeds up!|
 
+## Kul Tiran Marines
+Board and fixate players, drag and cleave.
+
+|Ability|Description|Notes|
+|---|---|---|
+|*Set Charge*|USE ITEM|Drops exploding barrels, drop them off side of boat using action button.|
+
+
 # Phase 2 -> at 60% 
 **GOAL:** Find Jaina and Kick Howling Winds
 
@@ -27,11 +35,31 @@
 |*Ice Shard*||Tank physical damage|On Heroic also applies stack that leads to tank swap.|
 |Avalanche |RUN OUT & Dodge|Now only affects tank, drops shard projectiles.  
 |Glacial Ray|AVOID LASER| Jaina casts  laser from facing|
-|Glacial Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
+|Ice Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
 
-## Kul Tiran Marines
-Board and fixate players, drag and cleave.
+
+# Phase 3 INTRO -> at 40% 
+**GOAL:** Clear Jaina'a Tide Freeze, Kill Tide Elemental
+
+*LUST* Destroy Ice Wall, FIGHT TIDE ELEMENTAL
 
 |Ability|Description|Notes|
 |---|---|---|
-|*Set Charge*|Drops exploding barrels, drop them off side of boat using action button.|
+|Flash Freeze|AVOID|Circle extending from Jaina that freezes then One Shots frozen players at end of cast.|
+|Heart of Frost | Run Out |Explodes after timer|
+|Heroic: Waterbolt Volley|INTERRUPT|Raid Damage|
+|Frozt Nova|Mass Dispel|Frost and Freeze for 8 Sec @ 100 Energy|
+|Arcane Barrage|Avoid|Jaina hurls stuff at you.|
+|*Chilling Touch* |BREAK OUT FRENS|No heat now, so need to break folks out of ice|
+|Broadside| RUN OUT or USE on Ordinance|Jaina's ship drops dot that ends up as void zone,, unless needed.|
+|Siegebreaker Blast| RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
+|*Ice Shard*||Tank physical damage|On Heroic also applies stack that leads to tank swap.|
+|Glacial Ray|AVOID LASER| Jaina casts  laser from facing|
+|Ice Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
+|Crystalline Dust|AVOID|Frontal Cone|
+|Shattering Lance|BREAK ICE|Freezes someone, then hurls lance.  Break them out first.|
+|Primastic Image|NUKE|Copies Jaina's abilities.|
+|Heroic: Orb of Frost|Soak Orb Path|Targets someone, fires orb,  soak orb.|
+
+
+
