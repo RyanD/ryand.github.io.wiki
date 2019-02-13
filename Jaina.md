@@ -25,16 +25,14 @@
 |Siegebreaker Blast| RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
 |Unexploded Ordinance|USE|3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.|
 
-
-![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)]
+![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)
 
 Exploded ordinance leaves fire circle, use to drop stacks, 15 seconds then EXPLODE.  Don't be in EXPLODE.
 
-|*Ice Shard*|Tank physical damage|On Heroic also applies stack that leads to tank swap.|
-Avalanche |Now only affects tank, drops shard projectiles.  RUN OUT & Dodge
-Glacial Ray|Ice Laser, AVOID! straight from facing|
-Glacial Fall - avoid circle, then comets leave trail
-![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)
+|*Ice Shard*||Tank physical damage|On Heroic also applies stack that leads to tank swap.|
+|Avalanche |RUN OUT & Dodge|Now only affects tank, drops shard projectiles.  
+|Glacial Ray|AVOID LASER| Jaina casts  laser from facing|
+|Glacial Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
 
 ## Kul Tiran Marines
 Board and fixate players, drag and cleave.
