@@ -24,11 +24,6 @@
 |Broadside| RUN OUT or USE on Ordinance|Jaina's ship drops dot that ends up as void zone,, unless needed.|
 |Siegebreaker Blast| RUN OUT|Targets player, in 10 sec explodes with damage over distance.|
 |Unexploded Ordinance|USE|3 Barrels that leave fire to clear stacks, exploded using Broadside! Don't damage otherwise.|
-
-![](https://github.com/RyanD/ryand.github.io/blob/master/Glacial%20Fall_1.mp4)
-
-Exploded ordinance leaves fire circle, use to drop stacks, 15 seconds then EXPLODE.  Don't be in EXPLODE.
-
 |*Ice Shard*||Tank physical damage|On Heroic also applies stack that leads to tank swap.|
 |Avalanche |RUN OUT & Dodge|Now only affects tank, drops shard projectiles.  
 |Glacial Ray|AVOID LASER| Jaina casts  laser from facing|
