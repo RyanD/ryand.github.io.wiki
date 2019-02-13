@@ -21,7 +21,7 @@ Board and fixate players, drag and cleave.
 |*Set Charge*|USE ITEM|Drops exploding barrels, drop them off side of boat using action button.|
 
 
-# Phase 2 -> at 60% 
+# Phase 2 @ 60% 
 **GOAL:** Find Jaina and Kick Howling Winds
 
 |Ability|Description|Notes|
@@ -38,7 +38,7 @@ Board and fixate players, drag and cleave.
 |Ice Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
 
 
-# Phase 3 INTRO -> at 40% 
+# Phase 3 @ 40% 
 **GOAL:** Clear Jaina'a Tide Freeze, Kill Tide Elemental
 
 *LUST* Destroy Ice Wall, FIGHT TIDE ELEMENTAL
