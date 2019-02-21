@@ -38,7 +38,7 @@ Board and fixate players, drag and cleave.
 |Ice Fall|AVOID| - avoid circle, then comets leave trail![](https://github.com/RyanD/ryand.github.io/blob/master/ezgif.com-video-to-gif.gif)|
 
 
-# Phase 3 @ 40% 
+# Phase 3 @ 30% 
 **GOAL:** Clear Jaina'a Tide Freeze, Kill Tide Elemental
 
 *LUST* Destroy Ice Wall, FIGHT TIDE ELEMENTAL
